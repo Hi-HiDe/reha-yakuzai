@@ -6,3 +6,6 @@ __pycache__/
 .wrangler/
 node_modules/
 .claude/
+# ローカル試験用の秘密情報
+.dev.vars*
+勉強会スライド/
